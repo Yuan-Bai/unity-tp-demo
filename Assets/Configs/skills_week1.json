@@ -1,0 +1,55 @@
+{
+  "skills": [
+    {
+      "id": "BasicAttack",
+      "displayName": "Basic Attack",
+      "baseDamage": 20.0,
+      "cooldown": 0.5,
+      "effects": [
+        {
+          "type": "Damage",
+          "target": "Target",
+          "baseDamage": 20.0
+        }
+      ]
+    },
+    {
+      "id": "Rally",
+      "displayName": "Rally",
+      "baseDamage": 0.0,
+      "cooldown": 3.0,
+      "effects": [
+        {
+          "type": "ApplyBuff",
+          "target": "Caster",
+          "buff": {
+            "id": "AttackUp",
+            "duration": 5.0,
+            "tickInterval": 0.0,
+            "attackBonus": 8.0,
+            "periodicDamage": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ignite",
+      "displayName": "Ignite",
+      "baseDamage": 0.0,
+      "cooldown": 4.0,
+      "effects": [
+        {
+          "type": "ApplyBuff",
+          "target": "Target",
+          "buff": {
+            "id": "BurnDot",
+            "duration": 4.0,
+            "tickInterval": 1.0,
+            "attackBonus": 0.0,
+            "periodicDamage": 8.0
+          }
+        }
+      ]
+    }
+  ]
+}

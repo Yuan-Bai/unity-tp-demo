@@ -1,0 +1,17 @@
+{
+    "name": "BattleFramework.Core",
+    "rootNamespace": "BattleFramework.Core",
+    "references": [
+        "GUID:bbabe9fd2d5607f498a510f38c7b2433",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

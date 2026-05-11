@@ -1,0 +1,17 @@
+{
+  "name": "BattleFramework.UI",
+  "rootNamespace": "BattleFramework.UI",
+  "references": [
+    "BattleFramework.Core",
+    "BattleFramework.Battle"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

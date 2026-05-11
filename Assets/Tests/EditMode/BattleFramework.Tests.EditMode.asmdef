@@ -1,0 +1,23 @@
+{
+  "name": "BattleFramework.Tests.EditMode",
+  "rootNamespace": "BattleFramework.Tests.EditMode",
+  "references": [
+    "BattleFramework.Core",
+    "BattleFramework.Battle",
+    "BattleFramework.Data"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

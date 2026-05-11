@@ -1,0 +1,21 @@
+{
+    "name": "BattleFramework.App",
+    "rootNamespace": "BattleFramework.App",
+    "references": [
+        "BattleFramework.Core",
+        "BattleFramework.Data",
+        "BattleFramework.Battle",
+        "BattleFramework.Lua",
+        "BattleFramework.UI",
+        "Cinemachine"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
